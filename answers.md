@@ -35,7 +35,7 @@ for page in range(1, 101):
     records.extend(data["results"])
 
 # Before saving , process the data: remove the direct pii and sensitive datas. From the records we can bring the statistical data or save only
-needed information instead of saving the whole record into database.
+# needed information instead of saving the whole record into database.
 save_to_database(records)
 '''
          
